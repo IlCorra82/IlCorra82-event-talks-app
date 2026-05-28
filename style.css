@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+    max-width: 960px;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#search-filter {
+    margin-bottom: 20px;
+}
+
+#category-search {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.talk-entry {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.talk-entry h3 {
+    margin-top: 0;
+    color: #0056b3;
+}
+
+.talk-entry .time {
+    font-weight: bold;
+    color: #555;
+}
+
+.talk-entry .speakers {
+    font-style: italic;
+    color: #666;
+}
+
+.talk-entry .category {
+    font-size: 0.9em;
+    color: #007bff;
+    margin-top: 5px;
+}
+
+.talk-entry .description {
+    margin-top: 10px;
+}
+
+.lunch-break {
+    background-color: #ffeeba;
+    border: 1px solid #ffc107;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    color: #856404;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    margin-top: 20px;
+}

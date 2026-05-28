@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Talks 2026 - Schedule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Tech Talks 2026</h1>
+        <p>A full day of insightful technical talks.</p>
+    </header>
+
+    <main>
+        <section id="search-filter">
+            <input type="text" id="category-search" placeholder="Search by category...">
+        </section>
+
+        <section id="schedule">
+            <h2>Event Schedule</h2>
+            <div id="talks-list">
+                <!-- Talks will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tech Talks. All rights reserved.</p>
+    </footer>
+
+    <script>
+        window.TALK_DATA = [
+  {
+    "id": "talk-1",
+    "title": "The Future of AI in Software Development",
+    "speakers": ["Dr. Ada Lovelace"],
+    "category": ["AI", "Software Engineering"],
+    "duration": 60,
+    "description": "Explore how artificial intelligence is transforming the landscape of software development, from automated code generation to intelligent debugging assistants."
+  },
+  {
+    "id": "talk-2",
+    "title": "Cloud-Native Architectures with Kubernetes",
+    "speakers": ["Linus Torvalds"],
+    "category": ["Cloud", "DevOps", "Kubernetes"],
+    "duration": 60,
+    "description": "A comprehensive guide to building and deploying scalable applications using Kubernetes and other cloud-native technologies."
+  },
+  {
+    "id": "talk-3",
+    "title": "Frontend Performance Optimization Techniques",
+    "speakers": ["Grace Hopper", "Alan Turing"],
+    "category": ["Frontend", "Web Development", "Performance"],
+    "duration": 60,
+    "description": "Learn advanced techniques to optimize your web application's performance, focusing on speed, responsiveness, and user experience."
+  },
+  {
+    "id": "talk-4",
+    "title": "Blockchain Fundamentals and Decentralized Applications",
+    "speakers": ["Satoshi Nakamoto"],
+    "category": ["Blockchain", "Web3", "Security"],
+    "duration": 60,
+    "description": "Understand the core concepts of blockchain technology and how to develop secure, decentralized applications."
+  },
+  {
+    "id": "talk-5",
+    "title": "Modern API Design with GraphQL",
+    "speakers": ["Guido van Rossum"],
+    "category": ["API", "Backend", "GraphQL"],
+    "duration": 60,
+    "description": "Discover the advantages of GraphQL for building flexible and efficient APIs, and learn best practices for schema design and development."
+  },
+  {
+    "id": "talk-6",
+    "title": "Cybersecurity Best Practices for Developers",
+    "speakers": ["Sherlock Holmes"],
+    "category": ["Security", "Development", "Best Practices"],
+    "duration": 60,
+    "description": "Essential cybersecurity knowledge for every developer to write secure code and protect applications from common vulnerabilities."
+  }
+];
+    </script>
+    <script src="script.js"></script>
+</body>
